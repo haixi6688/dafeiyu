@@ -1,0 +1,8 @@
+{
+  "versionCode": 10,
+  "versionName": "1.0.1",
+  "url": "https://gitee.com/zhang-dinghe/dafeiyu/releases/download/v1.0.361/%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%A1%8C%E5%AE%A0-1.1.361.apk",
+  "md5": "",
+  "changelog": "修复心情同步；增加语音；修复B站；调整输入框UI；部分设备麦克风存在网络异常",
+  "mandatory": false
+}
